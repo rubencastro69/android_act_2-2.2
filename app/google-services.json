@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "225650321347",
+    "firebase_url": "https://login-2b764-default-rtdb.firebaseio.com",
+    "project_id": "login-2b764",
+    "storage_bucket": "login-2b764.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:225650321347:android:6018a8b3c21c5fc0733f76",
+        "android_client_info": {
+          "package_name": "ruben.castro.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASq0ctKf-PaMG7Huv7IgwyD-tZJoIpUaw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
